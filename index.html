@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portifolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+      body {
+        line-height: 1.6;
+        color: #333;
+      }
+      header {
+        background: linear-gradient(90deg, #081361, #4285f4);
+        color: white;
+        text-align: center;
+        padding: 2rem;
+      }
+      header h1 {
+        font-size: 3rem;
+      }
+      header p {
+        font-size: 1.2rem;
+      }
+      .moha {
+        max-width: 1200px;
+        margin: 2rem auto;
+      }
+      .about{
+        /* background-color: #4285f4; */
+      }
+      .about,
+      .project,
+      .contact {
+        margin-bottom: 2rem;
+      }
+      .about-me {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        text-align: center;
+      }
+
+      .main-contant {
+        max-width: 600px;
+      }
+      .about h2,
+      .projects h1,
+      .contact h2 {
+        text-align: center;
+        font-size: 2.1rem;
+        line-height: 1.8;
+        margin-bottom: 1rem;
+        color: #081361;
+      }
+      .about p {
+        text-align: center;
+        font-size: 1.2rem;
+        line-height: 1.9;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .image {
+        border-radius: 10%;
+        width: 300px;
+        height: 400px;
+        object-fit: cover;
+      }
+      .projects .poroject {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+      }
+
+      .projects .poroject .poroject-card {
+        background-color: #494949;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        box-shadow: 0 4ox 6px rgba(211, 12, 12, 0.3);
+        max-width: 300px;
+        text-align: center;
+      }
+      .projects .poroject .poroject-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+      .contact input,
+      .contact textarea {
+        width: 100%;
+        max-width: 600px;
+        padding: 0.9rem;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+      form{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+      }
+      .contact p{
+        text-align: center;
+      }
+      form button{
+        margin-top: 9px;
+        padding: 20px;
+        min-width: 200px;
+        border-radius: 10px;
+        border: none;
+        background-color: #081361;
+        font-size: 1.3rem;
+        color: white;
+        cursor: pointer;
+      }
+      footer{
+         background: linear-gradient(90deg, #081361, #4285f4);
+        color: white;
+        text-align: center;
+        padding: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>my portifolio</h1>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa nesciunt
+        culpa dicta facere asperiores provident nobis architecto vel itaqu.
+      </p>
+    </header>
+    <div class="moha">
+      <section class="about">
+        <h2>about me</h2>
+        <div class="about-me">
+          <img
+            class="image"
+            src="./images/mohamed.jpg"
+            width="400"
+            height="400px"
+          />
+          <div class="main-contant">
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Praesentium exercitationem nesciunt quis, quia repellendus placeat
+              quibusdam delectus eos accusantium possimus recusandae perferendis
+              non ducimus nemo eveniet eligendi, nostrum vero natus? Lorem ipsum
+              dolor sit amet consectetur adipisicing elit. Consequatur impedit
+              placeat, quibusdam est deleniti repudiandae exercitationem,
+              corporis ullam fuga dignissimos, repellat earum nam officia
+              voluptas nihil non esse corrupti! Sequi?
+            </p>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Praesentium exercitationem nesciunt quis, quia repellendus placeat
+              quibusdam delectus eos accusantium possimus recusandae perferendis
+              non ducimus nemo eveniet eligendi, nostrum vero natus? Lorem ipsum
+              dolor sit amet consectetur adipisicing elit. Consequatur impedit
+              placeat, quibusdam est deleniti repudiandae exercitationem,
+              corporis ullam fuga dignissimos, repellat earum nam officia
+              voluptas nihil non esse corrupti! Sequi?
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="projects">
+        <h1>my projects</h1>
+        <div class="poroject">
+          <div class="poroject-card">
+            <img src="./images/car6.png" alt="" />
+            <h3>project1</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem
+              reprehenderit facilis assumenda vitae nisi inventore cumque
+              doloremque ea aliquam nesciunt non, quos, quibusdam nobis odio
+              quisquam ex, maxime recusandae similique?
+            </p>
+          </div>
+          <div class="poroject-card">
+            <img src="./images/car5.png" alt="" />
+            <h3>project1</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem
+              reprehenderit facilis assumenda vitae nisi inventore cumque
+              doloremque ea aliquam nesciunt non, quos, quibusdam nobis odio
+              quisquam ex, maxime recusandae similique?
+            </p>
+          </div>
+          <div class="poroject-card">
+            <img src="./images/car4.png" alt="" />
+            <h3>project1</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem
+              reprehenderit facilis assumenda vitae nisi inventore cumque
+              doloremque ea aliquam nesciunt non, quos, quibusdam nobis odio
+              quisquam ex, maxime recusandae similique?
+            </p>
+          </div>
+        </div>
+      </section>
+      <div class="contact">
+        <h2>contact me</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Error ut nemo
+          voluptatibus cum, at, iure atque en
+        </p>
+        <form action="">
+          <input type="text" placeholder="name" />
+          <input type="email" placeholder="email" />
+          <textarea rows="5" placeholder="your massage"> </textarea>
+          <button type="submit">send massage</button>
+        </form>
+      </div>
+      <footer>
+        <p>&copy;2026 my portifolion</p>
+      </footer>
+    </div>
+  </body>
+</html>
